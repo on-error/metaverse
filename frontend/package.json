@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    // ... existing code ...
+    "phaser": "^3.60.0"
+  },
+  "devDependencies": {
+    // ... existing code ...
+    "@vitejs/plugin-react": "^4.2.0",
+    "vite": "^6.0.7"
+  }
+}
