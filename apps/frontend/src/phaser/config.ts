@@ -1,3 +1,4 @@
+import GridEngine from "grid-engine";
 import Phaser from "phaser";
 
 // export const config = {
@@ -15,13 +16,22 @@ export const getConfig = (scene: any): Phaser.Types.Core.GameConfig => {
     width: 800,
     height: 600,
     backgroundColor: '#4488AA',
-    scene: scene,
+    scene: [scene],
     physics: {
       default: 'arcade',
       arcade: {
-        gravity: { y: 300, x: 0 },
+        gravity: { y: 0, x: 0 },
         debug: true
       }
+    },
+    plugins: {
+      scene: [
+        {
+          key: 'gridEngine',
+          plugin: GridEngine,
+          mapping: 'gridEngine'
+        }
+      ]
     }
   }
 }
